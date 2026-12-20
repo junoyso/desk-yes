@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'minecraft font';
+    src: url(minecraft_font.ttf);
+}
+
+body{
+    background-color: #daa85a;
+    color:#010057;
+    font-family: 'minecraft font', serif;
+    text-align: center;
+}
